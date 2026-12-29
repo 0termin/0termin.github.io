@@ -1,10 +1,1 @@
-### Lucas Otermin
-
-Hola! 👋
-
-<!--
-Mis Proyectos:
-
-
-
--->
+/spp = simple page projects
